@@ -4,7 +4,7 @@
 ![System Under Test](https://img.shields.io/badge/SUT-ParaBank%20Demo-green)
 ![Document](https://img.shields.io/badge/Doc-STD%20v1.0-orange)
 
-פרויקט בדיקות תוכנה ידניות (Manual QA) עבור מערכת הבנקאות המקוונת **ParaBank** מבית Parasoft.  
+פרויקט בדיקות תוכנה ידניות עבור מערכת הבנקאות המקוונת **ParaBank** מבית Parasoft.  
 המאגר (Repository) מכיל מסמך אפיון בדיקות תוכנה (**STD - Software Test Description**) ותסריטי בדיקה מפורטים (**Test Cases**) המכסים את התהליכים העסקיים המרכזיים במערכת.
 
 ---
